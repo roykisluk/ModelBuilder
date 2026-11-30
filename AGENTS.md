@@ -10,7 +10,7 @@ companion claude.ai page, `skills/macro-model-builder/assets/model-builder.html`
   the user's profile (`~/.config/model-builder/profile.md`) or in a page's stored data (`model/ref`), never here.
   `tools/clean-check.sh` checks files and history against a deny-list kept outside the repository; `tools/pre-push`
   runs it (install: `ln -s ../../tools/pre-push .git/hooks/pre-push`). `tools/clean-check.sh` is a copy of
-  ResearchRoom's; change it there first.
+  Ceteris's; change it there first.
 - The page in `assets/` is the only copy. A change made to a live page on claude.ai comes back here, and anything
   project-specific in it goes to that page's `model/ref` instead.
 - Run `node tools/check-page.js` after any change to the page. It runs the parts of the page marked

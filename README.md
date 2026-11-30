@@ -10,8 +10,8 @@ In Claude Code the skill can also set up a **companion page** on your claude.ai 
 and on the right the sketch (LaTeX source, a rendered page, an outline), the PDF of the draft you are extending, and
 the build's progress. Each model gets its own private page.
 
-Its sibling is Margin Questions (a PDF reader with Claude beside it), and both come from the same author as
-ResearchRoom (a dashboard for an empirical research project).
+Its sibling is Margin (a PDF reader with Claude beside it), and both come from the same author as
+Ceteris (a dashboard for an empirical research project).
 
 ## Install
 
@@ -50,7 +50,7 @@ never touch it. Any of these, in your own words:
   `references/library-integration.md`).
 - **LaTeX**: where your `.bib` lives, your compiler, a notation standard.
 - **Lean**: the project where you check finished models in Lean 4, if you have one.
-- **Margin Questions**: the address of your own copy, which the page links to.
+- **Margin**: the address of your own copy, which the page links to.
 - **Preferences**: anything you want every session to know. The skill proposes lines for this file when you correct
   it twice; it never edits its own files.
 
@@ -60,7 +60,7 @@ Each page keeps its data in its own storage, which only you and your editors can
 reference: `title`; `short`, the draft's short name, used for the tab and for citing the draft's equations as
 `(short.13)`; `brief`; `order`, the build order; `text`, the draft's equations; and `pdfAssetId`. It can also hold:
 - `learner`: the name the tutor uses (default "the learner");
-- `reader`: your Margin Questions address (no address, no link);
+- `reader`: your Margin address (no address, no link);
 - `macros`: your sketch's own LaTeX macros for the rendered page, as `{"name": {"tex": "… #1 … #2", "class": "…"}}`;
 - `rules`: your own tutor rules, which replace the page's whole, with `{{learner}}`, `{{brief}}`, `{{order}}` and
   `{{short}}` filled in.

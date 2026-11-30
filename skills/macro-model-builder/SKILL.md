@@ -36,7 +36,7 @@ and `references/library-integration.md` before touching papers or citations.
 Before anything else, read `~/.config/model-builder/profile.md` if it exists. It
 is the user's own file, kept outside this skill: their name, background and level,
 how they keep and fetch papers, their LaTeX and bibliography setup, where their
-Lean project lives, the address of their Margin Questions page, and standing
+Lean project lives, the address of their Margin page, and standing
 preferences. Where it differs from this skill's defaults, the profile wins. With
 no profile, ask only what the current step needs, or go without.
 
@@ -251,7 +251,7 @@ milliseconds)}. Notes for the tutor only go in `text` as lines starting
 "Tutor note".
 Optional `model/ref` fields: `learner` (the name the tutor uses, from the
 profile; default "the learner"), `reader` (the address of the user's own
-Margin Questions page, which the page links to), `macros` (the sketch's own
+Margin page, which the page links to), `macros` (the sketch's own
 `\newcommand`s the page should render, beyond the template's `\atype` and
 `\moment`, which it knows already; as
 `{"name": {"tex": "text with #1 #2", "class": "css-class"}}`, `class` optional),
