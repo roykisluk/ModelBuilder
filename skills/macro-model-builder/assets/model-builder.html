@@ -242,9 +242,9 @@ textarea:focus { outline: none; border-color: var(--accent); }
     <span class="stamp" id="stamp">Loading…</span>
     <button class="btn" id="exportBtn" title="Download the sketch as main.tex (packed in a .zip; a .tex file can't be downloaded from here directly)">Export .tex</button>
     <select class="btn" id="modelSel" aria-label="Model for the tutor">
-      <option value="opus">Opus 5.5 · most careful</option>
-      <option value="opusq">Opus 5.5 · quicker</option>
-      <option value="sonnet">Sonnet 5.5 · fastest</option>
+      <option value="opus">Opus 5.6 · most careful</option>
+      <option value="opusq">Opus 5.6 · quicker</option>
+      <option value="sonnet">Sonnet 5.6 · fastest</option>
     </select>
     <a class="btn" id="reader" hidden target="_blank" rel="noopener" title="Ask about a passage of a PDF">Margin ↗</a>
   </header>
@@ -318,9 +318,9 @@ const LS = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 const MODELS = {
-  opusq: { id: "claude-opus-5-5", tier: "complex", effort: "medium", label: "Opus 5.5 · quicker" },
-  opus: { id: "claude-opus-5-5", tier: "complex", effort: "high", label: "Opus 5.5 · most careful" },
-  sonnet: { id: "claude-sonnet-5-5", tier: "default", effort: "medium", label: "Sonnet 5.5" },
+  opusq: { id: "claude-opus-5-6", tier: "complex", effort: "medium", label: "Opus 5.6 · quicker" },
+  opus: { id: "claude-opus-5-6", tier: "complex", effort: "high", label: "Opus 5.6 · most careful" },
+  sonnet: { id: "claude-sonnet-5-6", tier: "default", effort: "medium", label: "Sonnet 5.6" },
 };
 const S = {
   db: null, sample: null, model: LS.get("mb.model", "opus"), handoff: "", clearing: false,
