@@ -4,6 +4,7 @@
 # the clean check itself still catches an e-mail address (the canary).
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
+unset $(git rev-parse --local-env-vars)  # from a linked worktree git sets GIT_DIR, and the canary commit below would land in this repository
 t=$(mktemp -d); trap 'rm -rf "$t"' EXIT
 node tools/check-page.js
 if command -v claude > /dev/null; then claude plugin validate . > /dev/null; fi
